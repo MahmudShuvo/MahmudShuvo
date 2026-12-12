@@ -1,4 +1,4 @@
-### Assalamualaikum. I am Mahmudul Hassan. Computer Science graduate from BRAC University. 
+### Hi. I am Mahmudul Hassan. Computer Science graduate from BRAC University. 
 
 
 
